@@ -6,6 +6,10 @@
 
 ---
 
+<p align="center">
+  <img src="elephants-at-waterhole.gif" alt="Elephants At Waterhole, animated ASCII art" width="720">
+</p>
+
 ### About me
 
 - 🛠️ Around 2 years of professional experience in **Laravel/PHP backends**, **workflow automation** and **CRM/API integrations**
