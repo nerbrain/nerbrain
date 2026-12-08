@@ -51,5 +51,3 @@
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
 ---
-
-<p align="center"><i>Let's build something useful. Feel free to reach out.</i></p>
